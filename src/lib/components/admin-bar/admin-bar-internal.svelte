@@ -1412,8 +1412,10 @@
 										vela:min-w-[18px] vela:h-[18px] vela:px-1 vela:rounded-full
 										vela:text-[10px] vela:font-semibold
 										vela:bg-[var(--cms-status-warn-bg)]
-										vela:text-[var(--cms-status-warn-text)]">{counts.total}</span
+										vela:text-[var(--cms-status-warn-text)]"
 										>
+											{counts.total}
+										</span>
 										<KbdShortcut keys="⌘P" />
 									</span>
 								{:else}
@@ -1421,9 +1423,9 @@
 								{/if}
 							</Menubar.Item>
 
-							<Menubar.Item class={menuItemClass} onSelect={onShareLink} disabled={!previewUrl}
-								>Share Preview Link…</Menubar.Item
-							>
+							<Menubar.Item class={menuItemClass} onSelect={onShareLink} disabled={!previewUrl}>
+								Share Preview Link…
+							</Menubar.Item>
 
 							<Menubar.Item
 								class={menuItemDestructiveClass}
@@ -1563,9 +1565,9 @@
 							<UserAvatar name={user.name} />
 						</Menubar.Trigger>
 						<Menubar.Content class={menuContentClassExt} align="end">
-							<Menubar.Item class={menuItemClass} onSelect={onLogout}
-								>Log Out {user.name}</Menubar.Item
-							>
+							<Menubar.Item class={menuItemClass} onSelect={onLogout}>
+								Log Out {user.name}
+							</Menubar.Item>
 						</Menubar.Content>
 					</Menubar.Menu>
 				</Menubar.Root>

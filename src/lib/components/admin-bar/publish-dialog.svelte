@@ -312,9 +312,9 @@
 					<label for="vela-release-name" class="vela:text-[13px] vela:text-bar-text">
 						Release name <span class="vela:text-bar-text-tertiary">(optional)</span>
 					</label>
-					<span class="vela:text-[12px] vela:text-bar-text-tertiary"
-						>Helps you find it in History</span
-					>
+					<span class="vela:text-[12px] vela:text-bar-text-tertiary">
+						Helps you find it in History
+					</span>
 				</div>
 				<Input
 					id="vela-release-name"

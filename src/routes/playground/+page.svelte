@@ -127,9 +127,9 @@
 
 		<Example id="CmsText" title="<CmsText>">
 			{#snippet description()}
-				A single line of plain text, edited inline. Enter is blocked. The value comes from <code
-					>fallback</code
-				> or from the children's text.
+				A single line of plain text, edited inline. Enter is blocked. The value comes from <code>
+					fallback
+				</code> or from the children's text.
 			{/snippet}
 			<h4 class="demo-heading"><CmsText name="text.heading" fallback="A plain-text heading" /></h4>
 			<p><CmsText name="text.body">Fallback taken from the children.</CmsText></p>
@@ -165,9 +165,9 @@ Ask the front desk for our [neighborhood guide](#CmsMarkdown).`}
 
 		<Example id="CmsImage" title="<CmsImage>">
 			{#snippet description()}
-				An image picked from the media library, with alt text. The fallback is a URL or a <code
-					>{'{ url, alt }'}</code
-				> value.
+				An image picked from the media library, with alt text. The fallback is a URL or a <code>
+					{'{ url, alt }'}
+				</code> value.
 			{/snippet}
 			<CmsImage name="image" alt="A hotel room" fallback="/cms-media/suite1-hero.jpg" />
 		</Example>
@@ -297,8 +297,10 @@ Ask the front desk for our [neighborhood guide](#CmsMarkdown).`}
 								<a
 									href={item.href}
 									target={item.newTab ? '_blank' : undefined}
-									aria-current={isActive(item, page.url) ? 'page' : undefined}>{item.label}</a
+									aria-current={isActive(item, page.url) ? 'page' : undefined}
 								>
+									{item.label}
+								</a>
 								{#if item.children.length}
 									<ul>
 										{#each item.children as child (child.id)}
@@ -637,8 +639,9 @@ Ask the front desk for our [neighborhood guide](#CmsMarkdown).`}
 
 		<Example id="CmsSchedule" title="<CmsSchedule>">
 			{#snippet description()}
-				Recurring events, each with a day, time, title, location and body. <code>scheduleByDay</code
-				>
+				Recurring events, each with a day, time, title, location and body. <code>
+					scheduleByDay
+				</code>
 				groups them by day.
 			{/snippet}
 			<CmsSchedule name="schedule" fallback={demoSchedule}>

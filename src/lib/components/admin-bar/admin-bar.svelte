@@ -209,13 +209,13 @@
 		<div class="cms-signin">
 			<span>Sign in to edit this site</span>
 
-			<button type="button" class="cms-signin__signin" onclick={() => (signinOpen = !signinOpen)}
-				>Sign in</button
-			>
+			<button type="button" class="cms-signin__signin" onclick={() => (signinOpen = !signinOpen)}>
+				Sign in
+			</button>
 
-			<button type="button" class="cms-signin__close" aria-label="Close" onclick={closeBar}
-				>×</button
-			>
+			<button type="button" class="cms-signin__close" aria-label="Close" onclick={closeBar}>
+				×
+			</button>
 		</div>
 		{#if signinOpen}
 			<div class="cms-signin-popover" role="dialog" aria-label="Sign in">
@@ -225,8 +225,10 @@
 						type="button"
 						class="cms-signin-popover__close"
 						aria-label="Close"
-						onclick={() => (signinOpen = false)}>×</button
+						onclick={() => (signinOpen = false)}
 					>
+						×
+					</button>
 				</div>
 				<iframe class="cms-signin-popover__iframe" src={`${endpoint}/iframe/login`} title="Sign in"
 				></iframe>
