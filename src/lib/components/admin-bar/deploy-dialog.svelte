@@ -34,8 +34,9 @@
 			<Dialog.Title>Deploy site</Dialog.Title>
 			<Dialog.Description>
 				Rebuilds the site with the latest published content and puts it live at
-				<span class="vela:font-mono vela:text-bar-text">{deploy.site?.url ?? 'the live site'}</span
-				>. Visitors only see published changes after a deploy.
+				<span class="vela:font-mono vela:text-bar-text">
+					{deploy.site?.url ?? 'the live site'}
+				</span>. Visitors only see published changes after a deploy.
 			</Dialog.Description>
 		</Dialog.Header>
 
@@ -65,9 +66,9 @@
 		</div>
 
 		<Dialog.Footer class="vela:justify-end vela:pt-2">
-			<Button variant="ghost" onclick={() => onOpenChange(false)} disabled={deploying}
-				>Cancel</Button
-			>
+			<Button variant="ghost" onclick={() => onOpenChange(false)} disabled={deploying}>
+				Cancel
+			</Button>
 			<Button variant="default" onclick={onConfirm} disabled={deploying || inFlight}>
 				{deploying ? 'Deploying…' : 'Deploy'}
 			</Button>

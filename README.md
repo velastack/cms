@@ -285,9 +285,9 @@ Hours, navigation, a team, a price list: one value with a fixed shape, edited in
 <CmsNav name="nav.primary">
 	{#snippet children(items)}
 		{#each items as item (item.id)}
-			<a href={item.href} aria-current={isActive(item, page.url) ? 'page' : undefined}
-				>{item.label}</a
-			>
+			<a href={item.href} aria-current={isActive(item, page.url) ? 'page' : undefined}>
+				{item.label}
+			</a>
 		{/each}
 	{/snippet}
 </CmsNav>
@@ -488,9 +488,9 @@ Iterates over a set of pages by route ID. Useful for index pages.
 <!-- Your own backend: fixed fields, editors change only the copy. -->
 <CmsForm action="?/contact" redirect="/thanks">
 	{#snippet children(form)}
-		<label
-			><CmsText name="contact.nameLabel" fallback="Name" /> <input name="name" required /></label
-		>
+		<label>
+			<CmsText name="contact.nameLabel" fallback="Name" /> <input name="name" required />
+		</label>
 		<label>
 			<CmsText name="contact.emailLabel" fallback="Email" />
 			<input name="email" type="email" required />

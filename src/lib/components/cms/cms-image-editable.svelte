@@ -320,8 +320,10 @@
 					type="button"
 					class="cms-image-edit__error-dismiss"
 					aria-label="Dismiss error"
-					onclick={dismissError}>×</button
+					onclick={dismissError}
 				>
+					×
+				</button>
 			</div>
 		{/if}
 	</span>

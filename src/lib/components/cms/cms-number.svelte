@@ -46,9 +46,9 @@
 {:else if children}
 	{@render children(0)}
 {:else}
-	<span class="cms-missing" data-cms-name={name} data-cms-scope={field.ref?.scopeId ?? '?'}
-		>{name}</span
-	>
+	<span class="cms-missing" data-cms-name={name} data-cms-scope={field.ref?.scopeId ?? '?'}>
+		{name}
+	</span>
 {/if}
 
 <style>

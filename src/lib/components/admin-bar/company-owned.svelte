@@ -17,9 +17,14 @@
 	<p class="vela:m-0 vela:text-[12px] vela:text-bar-text-secondary">
 		Managed by
 		{#if manager.url}
-			<a class="vela:underline vela:text-bar-text" href={manager.url} target="_blank" rel="noopener"
-				>{manager.by}</a
+			<a
+				class="vela:underline vela:text-bar-text"
+				href={manager.url}
+				target="_blank"
+				rel="noopener"
 			>
+				{manager.by}
+			</a>
 		{:else}
 			{manager.by}
 		{/if}

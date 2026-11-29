@@ -259,8 +259,10 @@
 									{formatDate(release.publishedAt)} · published by {release.publishedBy.email ||
 										release.publishedBy.name ||
 										release.publishedBy.id}{isLive ? ' · ' : ''}{#if isLive}<span
-											class="vela:text-[var(--cms-status-clean-dot)]">live now</span
-										>{/if}
+											class="vela:text-[var(--cms-status-clean-dot)]"
+										>
+											live now
+										</span>{/if}
 								</div>
 								{#if paths.length > 0}
 									<div class="vela:flex vela:flex-wrap vela:gap-1.5 vela:mt-2">
