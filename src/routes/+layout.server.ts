@@ -1,3 +1,4 @@
+import type { LayoutServerLoadEvent } from './$types.d.ts';
 import { editable, loadCms } from '../cms.js';
 import { error, redirect } from '@sveltejs/kit';
 import { defineBaseMetaTags } from 'svelte-meta-tags';
@@ -5,7 +6,7 @@ import { getLocale } from '#locales/main.url.js';
 
 export const prerender = true;
 
-export const load = async (event) => {
+export const load = async (event: LayoutServerLoadEvent) => {
 	const locale = getLocale(event.url);
 
 	const { baseMetaTags } = defineBaseMetaTags({

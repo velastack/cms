@@ -8,7 +8,7 @@
  *   2. asserts no `@import "tailwindcss"` remains (i.e. it actually ran),
  *   3. re-targets every rule that addresses the root at the scoping root,
  *   4. wraps the output in `@scope (.vela-admin-bar) { ... }`,
- *   5. overwrites dist/components/admin-bar/admin-bar.css.
+ *   5. overwrites dist/src/components/admin-bar/admin-bar.css.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -16,7 +16,7 @@ import { resolve } from 'node:path';
 
 const root = process.cwd();
 const input = resolve(root, 'src/lib/components/admin-bar/admin-bar.css');
-const output = resolve(root, 'dist/components/admin-bar/admin-bar.css');
+const output = resolve(root, 'dist/src/components/admin-bar/admin-bar.css');
 const cli = resolve(root, 'node_modules/.bin/tailwindcss');
 
 if (!existsSync(input)) {

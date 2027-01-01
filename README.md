@@ -42,7 +42,7 @@ CMS identity therefore can't be `(component file + field name)`. It has to be `(
 npm install @velastack/cms
 ```
 
-Requires SvelteKit 3, Svelte 5.57.1+, Vite 8.0.12+ and Node 22.17+. SvelteKit 2 projects stay on `@velastack/cms@^0.5`.
+Requires SvelteKit 3, Svelte 5.57.1+, Vite 8.0.12+ and Node 24.22+. SvelteKit 2 projects stay on `@velastack/cms@^0.5`.
 
 ## Quick start
 
