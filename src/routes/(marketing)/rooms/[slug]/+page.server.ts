@@ -1,7 +1,7 @@
-import type { RouteId, RouteParams } from './$types.d.ts';
+import type { EntryGenerator, RouteId, RouteParams } from './$types.d.ts';
 import { generateEntries } from '../../../../cms.js';
 
-export const entries = async () => {
+export const entries: EntryGenerator = async () => {
 	// const pages = await generateEntries('/(marketing)/rooms/[slug]' satisfies RouteId);
 	// return pages.map((page) => page.params);
 	// or

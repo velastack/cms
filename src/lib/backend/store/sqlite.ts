@@ -2,7 +2,7 @@
  * A structural view of the slice of `better-sqlite3` this backend uses.
  *
  * Declaring the shape here rather than importing `@types/better-sqlite3` has
- * three payoffs. The driver stays out of the emitted `dist/backend/*.d.ts`, so
+ * three payoffs. The driver stays out of the emitted `dist/types/backend/*.d.ts`, so
  * a consumer type-checking against `@velastack/cms/backend` needs neither the
  * package nor its types. `createRequire` is opaque to bundlers, which is what a
  * native `.node` binding needs anyway. And a host can hand in an already-open
