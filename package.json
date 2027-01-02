@@ -1,6 +1,6 @@
 {
 	"name": "@velastack/cms",
-	"version": "0.12.1",
+	"version": "0.12.2",
 	"description": "A scope-aware CMS for SvelteKit, for static or dynamic sites.",
 	"keywords": [
 		"svelte",
@@ -133,7 +133,7 @@
 		"@tiptap/extension-link": "^3.30.6",
 		"@tiptap/pm": "^3.30.6",
 		"@tiptap/starter-kit": "^3.30.6",
-		"@velastack/whatsapp": "^0.1.0",
+		"@velastack/whatsapp": "^0.1.1",
 		"bits-ui": "^2.19.0",
 		"devalue": "^6.0.0",
 		"tailwind-merge": "^3.6.0",
